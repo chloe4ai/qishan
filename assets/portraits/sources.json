@@ -1,0 +1,46 @@
+[
+  {
+    "key": "zhuge-liang",
+    "file": "zhuge-liang.jpg",
+    "title": "Zhuge Kongming Sancai Tuhui.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Zhuge_Kongming_Sancai_Tuhui.jpg",
+    "size": "574x900",
+    "license": "Public domain",
+    "artist": "Unknown author",
+    "date": "37th year of the Wanli reign (1609)",
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Zhuge%20Kongming%20Sancai%20Tuhui.jpg"
+  },
+  {
+    "key": "sima-yi",
+    "file": "sima-yi.jpg",
+    "title": "SimaYi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/SimaYi.jpg",
+    "size": "321x649",
+    "license": "Public domain",
+    "artist": "Unknown author",
+    "date": "Qing Dynasty",
+    "credit_page": "https://commons.wikimedia.org/wiki/File:SimaYi.jpg"
+  },
+  {
+    "key": "ma-su",
+    "file": "ma-su.jpg",
+    "title": "Ma Su Portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ma_Su_Portrait.jpg",
+    "size": "341x729",
+    "license": "Public domain",
+    "artist": "Unknown author",
+    "date": "n.d.",
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Ma%20Su%20Portrait.jpg"
+  },
+  {
+    "key": "jiang-wei",
+    "file": "jiang-wei.jpg",
+    "title": "JiangWei.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/JiangWei.jpg",
+    "size": "361x637",
+    "license": "Public domain",
+    "artist": "Unknown author",
+    "date": "Qing Dynasty",
+    "credit_page": "https://commons.wikimedia.org/wiki/File:JiangWei.jpg"
+  }
+]
